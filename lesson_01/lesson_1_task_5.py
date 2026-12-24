@@ -1,5 +1,7 @@
 def num(let):
-    print(let, end='') # nun = 88005553535
+    print(let, end='')  # num = 88005553535
+
+
 num('8')
 num('8')
 num('0')
